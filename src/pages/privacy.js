@@ -25,31 +25,30 @@ export default function Privacy() {
 
           <div className="mx-auto max-w-4xl text-lg leading-8">
             <p className="mb-6">
-              This website is hosted on GitHub Pages and serves as a personal
-              portfolio showcasing professional experience, projects and
-              technical skills.
+              Pedro Vieira Coding is a personal portfolio showcasing
+              professional experience, projects and technical skills.
             </p>
 
             <p className="mb-6">
-              No personal information is collected directly through this
-              website.
+              This website does not directly collect personal information from
+              visitors.
             </p>
 
             <p className="mb-6">
-              If you choose to contact me through email, LinkedIn, Facebook or
-              other social media channels, any information provided will be
+              If you choose to get in touch via email, LinkedIn, Facebook or
+              other social media platforms, any information you provide will be
               used solely to respond to your enquiry.
             </p>
 
             <p className="mb-6">
-              This website is hosted by GitHub Pages. GitHub may collect
-              technical information such as IP addresses, browser information
-              and cookies as part of its hosting infrastructure.
+              The site is hosted on GitHub Pages. As part of its hosting
+              infrastructure, GitHub may process technical information such as
+              IP addresses, browser details and cookies.
             </p>
 
             <p className="mb-6">
-              For more information, please refer to the following GitHub
-              policies:
+              Additional information is available in GitHub&apos;s privacy and
+              cookie policies:
             </p>
 
             <ul className="mb-6 list-disc pl-6 space-y-2">
@@ -63,6 +62,7 @@ export default function Privacy() {
                   GitHub Privacy Statement
                 </a>
               </li>
+
               <li>
                 <a
                   href="https://docs.github.com/en/site-policy/privacy-policies/github-cookies"
@@ -76,7 +76,7 @@ export default function Privacy() {
             </ul>
 
             <p className="mb-6">
-              For privacy-related enquiries or requests regarding personal
+              For privacy-related enquiries or requests concerning personal
               data, please contact:
               <br />
               <a
