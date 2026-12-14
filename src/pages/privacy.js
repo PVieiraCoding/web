@@ -7,10 +7,10 @@ export default function Privacy() {
   return (
     <>
       <Head>
-        <title>Política de Privacidade | Pedro Vieira</title>
+        <title>Privacy Policy | Pedro Vieira Coding</title>
         <meta
           name="description"
-          content="Política de Privacidade."
+          content="Privacy Policy for Pedro Vieira Coding."
         />
       </Head>
 
@@ -19,38 +19,76 @@ export default function Privacy() {
       <main className="w-full dark:text-light">
         <Layout className="pt-16">
           <AnimatedText
-            text="Política de Privacidade"
+            text="Privacy Policy"
             className="mb-16 !text-6xl lg:!text-5xl sm:!text-4xl"
           />
 
           <div className="mx-auto max-w-4xl text-lg leading-8">
             <p className="mb-6">
-              Os dados pessoais facultados através deste website, correio
-              eletrónico, telefone ou redes sociais são utilizados
-              exclusivamente para resposta a pedidos de informação e apoio
-              informático.
+              This website is hosted on GitHub Pages and serves as a personal
+              portfolio showcasing professional experience, projects and
+              technical skills.
             </p>
 
             <p className="mb-6">
-              A assistência remota é realizada apenas mediante autorização
-              prévia do utilizador, podendo a sessão ser interrompida a qualquer
-              momento.
+              No personal information is collected directly through this
+              website.
             </p>
 
             <p className="mb-6">
-              Os dados fornecidos não são cedidos a terceiros nem utilizados
-              para finalidades diferentes das relacionadas com o contacto
-              solicitado.
+              If you choose to contact me through email, LinkedIn, Facebook or
+              other social media channels, any information provided will be
+              used solely to respond to your enquiry.
             </p>
 
             <p className="mb-6">
-              Nos termos do Regulamento (UE) 2016/679 (RGPD), o titular dos
-              dados poderá solicitar o acesso, retificação ou eliminação dos
-              seus dados pessoais.
+              This website is hosted by GitHub Pages. GitHub may collect
+              technical information such as IP addresses, browser information
+              and cookies as part of its hosting infrastructure.
             </p>
 
-            <p>
-              Última atualização: dezembro de 2026.
+            <p className="mb-6">
+              For more information, please refer to the following GitHub
+              policies:
+            </p>
+
+            <ul className="mb-6 list-disc pl-6 space-y-2">
+              <li>
+                <a
+                  href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-primary"
+                >
+                  GitHub Privacy Statement
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://docs.github.com/en/site-policy/privacy-policies/github-cookies"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline hover:text-primary"
+                >
+                  GitHub Cookie Policy
+                </a>
+              </li>
+            </ul>
+
+            <p className="mb-6">
+              For privacy-related enquiries or requests regarding personal
+              data, please contact:
+              <br />
+              <a
+                href="mailto:pvieiracoding@gmail.com"
+                className="underline hover:text-primary"
+              >
+                pvieiracoding@gmail.com
+              </a>
+            </p>
+
+            <p className="text-sm opacity-75">
+              Last updated: December 2026.
             </p>
           </div>
         </Layout>
